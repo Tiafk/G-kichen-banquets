@@ -1,0 +1,286 @@
+@charset "UTF-8";
+.main {
+  overflow: hidden;
+  font-family: "Montserrat-reg";
+}
+.main .main-sec {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: auto;
+  padding: 57px;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  justify-self: center;
+}
+.main .main-sec .img-con-bg {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 1;
+}
+.main .main-sec .img-con-bg img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+.main .main-sec .text-con {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+  justify-self: center;
+  z-index: 2;
+  max-width: 900px;
+  color: #fff;
+}
+.main .main-sec .text-con h1 {
+  font-family: "about-cursive";
+  padding-bottom: 30px;
+  font-size: 58px;
+  line-height: 2;
+}
+.main .main-sec .text-con p {
+  font-size: 17px;
+  padding-bottom: 32px;
+}
+
+@media (max-width: 768px) {
+  .main .main-sec .text-con h1 {
+    font-size: clamp(27px, 6vw, 58px);
+    padding-bottom: clamp(15px, 3vw, 30px);
+  }
+  .main .main-sec .text-con p {
+    font-size: clamp(15px, 3vw, 20px);
+  }
+}
+.block-slider {
+  box-sizing: border-box;
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  margin-bottom: 40px;
+  padding: 0 10px;
+}
+.block-slider p {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: 10%;
+  font-size: 20px;
+  color: #1C1C1C;
+  padding: 72px 0 28px;
+}
+.block-slider .mySwiper_about {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  width: 100%;
+  height: 560px;
+  overflow: visible;
+}
+.block-slider .mySwiper_about .swiper-wrapper {
+  box-sizing: border-box;
+  padding-bottom: 20px;
+}
+.block-slider .mySwiper_about .swiper-wrapper .swiper-slide {
+  display: flex;
+  width: auto;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  overflow: hidden;
+}
+.block-slider .mySwiper_about .swiper-wrapper .swiper-slide img {
+  border-radius: 20px;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.swiper-button-next {
+  margin-right: 20px;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  display: none !important;
+  width: 36px !important;
+  height: 36px !important;
+  color: #1C1C1C !important;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+.swiper-button-next ::slotted(svg), .swiper-button-next svg, .swiper-button-prev ::slotted(svg), .swiper-button-prev svg {
+  width: 25% !important;
+}
+
+.swiper-scrollbar {
+  width: 220px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  position: relative;
+  margin-top: 20px;
+}
+
+.swiper-scrollbar {
+  background: rgba(0, 0, 0, 0.1);
+  height: 2px !important;
+  border-radius: 2px;
+}
+
+@media (max-width: 1310px) {
+  .block-slider p {
+    box-sizing: border-box;
+    margin-left: 0;
+    padding-top: clamp(44px, 10vw, 72px);
+    padding-bottom: clamp(56px, 10vw, 28px);
+  }
+}
+@media (min-width: 1200px) {
+  .swiper-button-next, .swiper-button-prev {
+    display: flex !important;
+  }
+}
+@media (max-width: 1085px) {
+  .block-slider .mySwiper_about {
+    height: clamp(350px, 40vw, 560px);
+  }
+}
+@media (max-width: 768px) {
+  .block-slider h2 {
+    margin-left: 12px;
+  }
+}
+.sec-locations {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  margin-top: 72px;
+  align-items: center;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+.sec-locations .con-positon:nth-child(5) {
+  gap: 72px;
+}
+.sec-locations .con-positon:last-child {
+  margin-bottom: 72px;
+}
+.sec-locations .con-positon {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+}
+.sec-locations .con-positon .block-inf {
+  display: flex;
+  flex-direction: column;
+}
+.sec-locations .con-positon .text {
+  font-family: "Montserrat-bold";
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+.sec-locations .con-positon .about-btn {
+  align-self: start;
+  font-family: "Montserrat-bold";
+  cursor: pointer;
+  border: 0;
+  height: 100%;
+  padding: 15px 24px;
+  color: #1C1C1C;
+  border-radius: 16px;
+  font-size: 17px;
+}
+.sec-locations .con-positon .about-btn.disabled {
+  background-color: rgba(28, 28, 28, 0.05);
+  backdrop-filter: blur(7.5px);
+}
+.sec-locations .con-positon .about-btn.yellow {
+  background-color: rgb(255, 231, 10);
+}
+.sec-locations .con-positon .about-btn.yellow a {
+  display: flex;
+  gap: 15px;
+  color: #1C1C1C;
+}
+.sec-locations .con-positon .about-btn.yellow a svg {
+  width: 20px;
+  height: 20px;
+}
+.sec-locations .con-positon .line {
+  background-color: rgba(28, 28, 28, 0.1);
+  width: 100%;
+  height: 1px;
+  margin: 72px 0;
+}
+
+@media (max-width: 768px) {
+  .sec-locations .con-positon .text {
+    font-size: clamp(21px, 5vw, 28px);
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Для компенсации фиксированного хедера */
+section[id] {
+  scroll-margin-top: 80px; /* Высота вашего хедера */
+}
+
+@font-face {
+  font-family: "about-cursive";
+  src: url("../fonts/KalissaRegular_0.otf"), url("../fonts/KalissaRegular_0.ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat-reg";
+  src: url("../fonts/Montserrat-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat-bold";
+  src: url("../fonts/Montserrat-Bold.ttf");
+  font-weight: 700;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Montserrat-semi";
+  src: url("../fonts/Montserrat-SemiBold.ttf");
+  font-weight: 500;
+  font-style: Medium;
+}
+@font-face {
+  font-family: "Montserrat-light";
+  src: url("../fonts/Montserrat-Light.ttf");
+  font-weight: 300;
+  font-style: normal;
+}/*# sourceMappingURL=main.css.map */
