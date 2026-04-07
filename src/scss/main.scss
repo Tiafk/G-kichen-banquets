@@ -1,6 +1,10 @@
 @import './mainPage';
-@import './swiperSlider';
+// @import './swiperSlider';
 @import './location';
+@import './textMain';
+@import './tabs';
+@import './iconSec';
+
 
 *{
     margin: 0;
@@ -19,6 +23,13 @@ a {
 /* Для компенсации фиксированного хедера */
 section[id] {
     scroll-margin-top: 80px; /* Высота вашего хедера */
+}
+@font-face {
+    font-family: 'green-size';
+    src:
+    url('../fonts/CertaSansMedium.otf');
+    font-weight: 700;
+    font-style: normal;
 }
 
 @font-face {

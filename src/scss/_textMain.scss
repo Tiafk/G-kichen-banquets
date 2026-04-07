@@ -1,0 +1,32 @@
+.text-top {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 1400px;
+        align-items: center;
+
+        h2 {
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        p {
+            font-size: 18px;
+        }
+    }
+}
+
+@media (max-width:720px) {
+    .text-top .wrapper h2 {
+        font-size: clamp(18px,4vw,24px);
+    }
+    .text-top .wrapper p {
+        font-size: clamp(14px,3vw,18px);
+    }
+}
