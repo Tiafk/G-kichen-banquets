@@ -69,11 +69,6 @@
 }
 
 @media (max-width:800px) {
-    // .main .sec-locations .con-positon .img-loc {
-        // width: clamp(180px,42vw,300px);
-        // min-width: 180px;
-        // height: clamp(120px,26vw,200px);
-    // }
     .main .sec-locations .con-positon .contact-container .text {
         font-size: clamp(16px,4vw,28px);
         margin-bottom: clamp(10px,2vw,28px);
