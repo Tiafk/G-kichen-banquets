@@ -17,7 +17,7 @@
     span {
         font-family: 'green-size';
         font-size: 80px;
-        color: rgb(79, 165, 79);
+        color: #fe471c;
     }
 }
 .tabs-container {
@@ -78,6 +78,10 @@
         background-color: #aeaeae;
         width: 100%;
         height: 100%;
+        img {
+            width: 100%;
+            object-fit: cover;
+        }
     }
     .text-con {
         box-sizing: border-box;
@@ -86,6 +90,10 @@
         flex-direction: column;
         width: 100%;
         padding-left: 30px;
+
+        p {
+            margin-bottom: 20px;
+        }
 
         .btn-tabs {
             cursor: pointer;

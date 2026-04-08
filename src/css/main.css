@@ -83,14 +83,16 @@
   gap: 30px;
 }
 .sec-locations .con-positon .img-loc {
+  display: flex;
+  width: 100%;
   min-width: 300px;
+  max-width: 300px;
   height: 200px;
   border: 2px solid #000;
   border-radius: 20px;
   -o-object-fit: cover;
      object-fit: cover;
   overflow: hidden;
-  display: flex;
   align-items: center;
   justify-content: center;
   align-self: center;
@@ -101,6 +103,7 @@
   align-items: center;
   align-self: center;
   justify-content: center;
+  width: 100%;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
@@ -127,12 +130,11 @@
   width: 20px;
   height: 20px;
 }
+.sec-locations .con-positon .contact-container .sub-text {
+  margin-top: 15px;
+}
 
 @media (max-width: 800px) {
-  .main .sec-locations .con-positon .img-loc {
-    min-width: clamp(180px, 42vw, 300px);
-    height: clamp(120px, 26vw, 200px);
-  }
   .main .sec-locations .con-positon .contact-container .text {
     font-size: clamp(16px, 4vw, 28px);
     margin-bottom: clamp(10px, 2vw, 28px);
@@ -141,6 +143,14 @@
 @media (max-width: 768px) {
   .sec-locations .con-positon .text {
     font-size: clamp(21px, 5vw, 28px);
+  }
+  .sec-locations .con-positon {
+    gap: 0;
+    flex-direction: column;
+  }
+  .sec-locations .con-positon .img-loc {
+    max-width: none;
+    border: 0;
   }
 }
 .text-top {
@@ -193,7 +203,7 @@
 .title-tabs span {
   font-family: "green-size";
   font-size: 80px;
-  color: rgb(79, 165, 79);
+  color: #fe471c;
 }
 
 .tabs-container {
@@ -259,6 +269,11 @@
   width: 100%;
   height: 100%;
 }
+.tab-pane .img-con img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
 .tab-pane .text-con {
   box-sizing: border-box;
   display: flex;
@@ -266,6 +281,9 @@
   flex-direction: column;
   width: 100%;
   padding-left: 30px;
+}
+.tab-pane .text-con p {
+  margin-bottom: 20px;
 }
 .tab-pane .text-con .btn-tabs {
   cursor: pointer;
@@ -384,7 +402,6 @@
   align-items: center;
   max-width: 400px;
   gap: 15px;
-  justify-content: space-between;
   text-align: center;
 }
 .icon-sec .wrapper .icon-block .img-con {
